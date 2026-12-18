@@ -1,8 +1,9 @@
 ---
 name: script-creator
 description: This skill should be used when the user asks to "create a script", "write a TypeScript script", "make a bun script", or wants to automate a task with a quick TypeScript utility. It guides script creation using Bun runtime with a solve-first-then-generalize philosophy.
-version: 1.0.0
 license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 ## Purpose
